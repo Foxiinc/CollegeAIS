@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "AIS.WebApi\\AIS.WebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ais-frontend\\ais-frontend.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

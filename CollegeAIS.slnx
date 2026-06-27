@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="ais-frontend/ais-frontend.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="AIS.WebApi/AIS.WebApi.csproj">
+    <BuildDependency Project="ais-frontend/ais-frontend.esproj" />
+  </Project>
+  <Project Path="CollegeTests/CollegeTests.csproj" />
+</Solution>

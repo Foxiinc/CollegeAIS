@@ -1,0 +1,2 @@
+C:\Users\rusla\source\repos\CollegeAIS\ais-frontend\obj\Debug\ais-frontend.esproj.CoreCompileInputs.cache
+D:\Projects\CollegeAIS\ais-frontend\obj\Debug\ais-frontend.esproj.CoreCompileInputs.cache

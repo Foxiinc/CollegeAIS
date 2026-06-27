@@ -1,0 +1,6 @@
+@AIS.WebApi_HostAddress = http://localhost:5031
+
+GET {{AIS.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
